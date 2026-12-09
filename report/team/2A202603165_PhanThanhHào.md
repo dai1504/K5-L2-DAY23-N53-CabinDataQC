@@ -17,3 +17,7 @@ Ngưỡng EAR phải hiệu chỉnh theo từng clip và từng mắt. Cờ từ
 ## Việc trước Day 24
 
 Soát lại I-012–I-017, ưu tiên những đoạn EAR qua kính; xác nhận số liệu sau khi chạy lại report. Ô 5 là tự chấm cá nhân trong `local/tu_cham_2A202603165.csv` và nộp riêng trên LMS.
+
+## Xác nhận cá nhân
+
+Đã đối chiếu và xác nhận nội dung phần DMS (`todo3_dms_su_kien_vs_frame`, `todo4_dms_ear`, `todo5_bai3_cau_truc` và các issue I-012–I-017 trong `ket-qua/issue_list.csv`) đúng với phần việc thực tế của Phan Thanh Hào (2A202603165).
