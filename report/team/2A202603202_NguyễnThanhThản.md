@@ -17,3 +17,7 @@ Từ “GPS” trong ghi chú chưa đủ chứng minh lộ vị trí: I-018 là
 ## Việc trước Day 24
 
 Ưu tiên cách ly các clip thiếu/sai phiếu; đối chiếu lại `manifest.csv`, `phieu_dong_y.csv`, `chia_tap.csv` trước khi dùng dữ liệu. Ô 5 là tự chấm cá nhân trong `local/tu_cham_2A202603202.csv` và nộp riêng trên LMS.
+
+## Xác nhận cá nhân
+
+Đã đối chiếu và xác nhận nội dung phần Hồ sơ (`todo1_hoso_phieu`, `todo2_hoso_chia_tap_ma_tran` và các issue I-018–I-023 trong `ket-qua/issue_list.csv`) đúng với phần việc thực tế của Nguyễn Thanh Thản (2A202603202). Đã mở lại `lo/CAB-B01/hoso/`: `cab_2033.mp4` source=real, consent_id rỗng; `cab_2094.mp4` P002 dùng C001 trong khi `phieu_dong_y.csv` ghi C001 thuộc P001 (P002 có C002); `syn_0001.png` source=synth nằm ở split=test; P002 có `cab_2074.mp4`=train và `cab_2094.mp4`=test; ô khau_trang|nang_gat đếm được 0/10 clip thật. `cab_2019.mp4` chỉ ghi "GPS tắt khi thu", không có tọa độ nên I-018 là cờ nhầm, dữ liệu hợp lệ. Chạy lại script trên CAB-B01 cho report trùng khớp `ket-qua/report_CAB-B01.csv`.
